@@ -1,11 +1,16 @@
 ---
 title: Research
 others:
+  - title: Lessons Learned from Five Years of Artifact Evaluations at EuroSys
+    authors: D. Cono D’Elia, T.D. Doudali, C. Giuffrida, M. Matos, S. Pirelli, G. Portokalidis, V. Schiavoni, S. Signorello, A. Vahldiek-Oberwagner
+    venue: REP '25
+    slug: eurosys-ae
+    doi: https://doi.org/10.1145/3736731.3746152
   - title: Towards Safer Heuristics With XPlain
     venue: HotNets '24
     authors: P. Karimi, S. Pirelli, S. Kakarla, R. Beckett, S. Segarra, B. Li, P. Namyar, B. Arzani
     slug: xplain
-    doi: 10.1145/3696348.3696884
+    doi: https://doi.org/10.1145/3696348.3696884
   - title: Verifying Software Network Functions with No Verification Expertise
     venue: SOSP '19
     authors: A. Zaostrovnykh, S. Pirelli, R. Iyer, M. Rizzo, L. Pedrosa, K. Argyraki, G. Candea
