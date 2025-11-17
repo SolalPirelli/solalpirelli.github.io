@@ -1,6 +1,6 @@
 ---
 title: Benchmarking
-order: 5
+order: 2
 description: Dos and don'ts of benchmarking systems for research.
 ---
 

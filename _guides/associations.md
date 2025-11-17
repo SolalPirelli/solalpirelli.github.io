@@ -1,6 +1,6 @@
 ---
 title: Coordinating an association
-order: 10
+order: 9
 description: How to have fun organizing cool events as a group without losing your mind or wasting everyone's time.
 ---
 

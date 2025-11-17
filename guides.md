@@ -2,7 +2,7 @@
 title: Guides
 ---
 
-{% assign sorted_guides = site.guides | sort_by: "order" | reverse %}
+{% assign sorted_guides = site.guides | sort: "order" %}
 {% for item in sorted_guides %}
 {% unless item.hidden %}
 ## [{{ item.title }}](/guides/{{ item.slug }})
