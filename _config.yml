@@ -3,7 +3,9 @@ me:
   github: solalpirelli
   linkedin: solalpirelli
   summary: |-
-     I did my PhD at [EPFL](https://epfl.ch) on automated software verification, making it more practical for [real-world code](/research/klint)
+     I currently work on the Scala compiler in the [Programming Methods lab](https://www.epfl.ch/labs/lamp/) at [EPFL](https://epfl.ch).
+
+     I did my PhD at EPFL on automated software verification, making it more practical for [real-world code](/research/klint)
      and showing that verifiability helps [performance](/research/tinynf) and [safety](/research/tinynf-langs).  
      I also co-taught the [Software Engineering](https://github.com/sweng-epfl/public)
      and [Software Development Project](https://github.com/sweng-epfl/public/tree/main/project) courses.
