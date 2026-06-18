@@ -99,6 +99,9 @@ Some of them actually improve concrete cases.
 Many of them either do not measurably change anything, or yield improvements too small to be worth their cost.
 This anti-pattern is frequently found in existing processes, when people complain they simply have no time to do anything, yet most of their time appears to be spent on unnecessary matters.
 
+**Endless Excuses.**
+Some people always have an excuse for why they can't do a task right now. These excuses are typically time-limited, such as a project deadline, so it's tempting to accept them and wait for the excuse to run out. However, when someone keeps coming up with a new excuse each time, you cannot keep waiting. Causation goes the other way than you'd expect: they have an excuse because they haven't done it. The only way out is to explain to them that if they care about the tasks they signed up for, they must find time for these tasks, and if not, they should limit their involvement to what they can actually do.
+
 **Formality Factory.**
 Some people love formality. I'm one of them. But this can degenerate into constantly inventing new rules and formalizing things that do not need formalizing.
 Sooner or later this backfires, because nobody can keep track of all of the rules, and obeying these rules imposes too much overhead and drains the fun out of organizing.
