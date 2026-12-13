@@ -1,0 +1,57 @@
+From: Solal Pirelli
+To: <all members of the ACM Publications Board at the time of writing, using the email addresses available on the ACM Publications Board website>
+Date: February 4, 2026
+
+Dear ACM Publications Board,
+
+**The ACM currently publishes many papers it should reasonably know to be fraudulent, as a result of ACM staff failing to meet the most basic obligations of their job.**
+
+I wish I didn't have to write this email, but this lack of self-policing is especially problematic at a time when many political leaders are looking for reasons to ignore and demean scientists.
+Taking multiple years to investigate and then partly ignore blatant examples of scientific misconduct does not cut it, and certainly goes against the Publications Board's declared mission of "maintaining ACM as a brand of quality".
+
+To give you an idea of the kind of obvious problems at play:
+- 6 columns of references including 113 to the TPC chair for just 1 column of main body: https://pubpeer.com/publications/DBBD091C274653EBF04FC75E8B4B0F
+- Citations to the TPC chair that an author publicly denies inserting: https://pubpeer.com/publications/8DC24BCCDA68EC1954E1FCA74FDB8E
+- Text unrelated to the conference topic that's also plagiarized: https://pubpeer.com/publications/CC3A9B757DDEA2F20922CC2CA78FB2
+All of these problems are so basic that any scientist can confirm them on sight.
+Even non-scientists can confidently confirm such obvious issues using publicly available training materials, e.g., https://osf.io/5vknq
+Such problems should never take more than a few months to be resolved.
+
+As you can tell from the email exchange below, including the attached letter sent at the start of the thread, the ACM:
+- acknowledges that the TPC chair of a series of conferences, along with some of his collaborators, have gravely violated its policies; and
+- acknowledges this TPC chair modified others' camera-ready papers without their consent; and...
+- believes that there is no need to retract its proceedings aside from a few specific cases.
+
+This is both absurd and against industry-wide standards.
+When a publisher cannot trust the integrity of a peer review process, it must retract all articles accepted through that process, even if there is no evidence authors were involved.
+Other publishers do this frequently, e.g.:
+- Wiley: https://onlinelibrary.wiley.com/toc/2037/2023/2023/1
+- Sage: https://journals.sagepub.com/doi/10.3233/JIFS-219434
+- Elsevier: https://www.sciencedirect.com/science/article/pii/S0141933124000383
+- Taylor & Francis: https://www.tandfonline.com/doi/full/10.1080/21655979.2026.2614847
+The publisher-wide Committee for Publication Ethics, of which the ACM is a member, specifically recommends batch retractions when "there is evidence of large scale systematic manipulation of the publication process" (https://publicationethics.org/guidance/guideline/retraction-guidelines)
+
+What the ACM actually did is:
+- Retracted less than 10% of the papers, more than 2 years after the initial report
+- Claimed they would retract and correct more "over the coming days and weeks", 3 months ago, without doing so
+- Removed all notices of concern, which combine with the previous point means there are papers the ACM intends to retract that currently have no notice of concern
+- Stealthily corrected some front matters, i.e., replaced published material without disclosure: https://pubpeer.com/publications/69ADFB2B2293E4DDEC736C71CF6B6F#7
+- Failed to commit to any deadline, to explain any of the delays, or to even acknowledge that one can infer the ACM's priorities based on its public actions
+Let's not mince words: this is completely unacceptable for a professional department run by paid staff.
+No professor would accept a PhD student or even an undergrad doing less than 10% of their work, refusing to commit to deadlines by making vague claims that there is too much work, going against guidelines, and claiming that their priorities can't be inferred from their actions.
+Yet Scott Delman does all of that and is compensated 460 000 USD per year, including a bonus of 93 000 USD! (see Schedule J part 2 in https://projects.propublica.org/nonprofits/organizations/131921358/202531209349303908/full)
+
+As a result of its failures, the ACM looks considerably worse than other publishers.
+For instance, its retraction rate of papers with "tortured phrases", nonsensical substitutions from automated paraphrasing to avoid plagiarism detection, is only 16%, below that of other publishers like the IEEE, Springer, or Frontiers: https://dbrech.irit.fr/pls/apex/f?p=9999:35:
+
+Compare an effective publisher reaction to a public report of problems: https://pubpeer.com/publications/C79FE419CFFEAB74CDBC6DCBD72EE2
+With Scott Delman taking literal years before accepting that an investigation is in order: https://pubpeer.com/publications/83CCE7AD292E3CEDE6B33700FD9B4B
+It's difficult to think of a more ridiculous caricature of bureaucracy than a Director of Publications stating multiple reports of plagiarism don't count because they weren't submitted through the right form.
+
+The best time for decisive action was years ago, but the second-best time is now.
+Please do not let the staff whose salaries are paid by paper and conference fees continue to make all honest ACM-published scientists look terrible through publishing cartoonishly bad papers published alongside real science.
+
+Best regards,
+Solal Pirelli
+
+(rest of the email: forwarding communication with the ACM)
