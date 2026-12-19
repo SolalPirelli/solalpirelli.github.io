@@ -1,6 +1,11 @@
 ---
 title: Research
 others:
+  - title: "Opening Pandora's box: Paper mills in conference proceedings"
+    authors: A. Abalkina, M. Kunešová, Y. Ozturk, S. Pirelli
+    venue: Accountability in Research (Volume 33, 2026)
+    slug: pandora
+    doi: https://doi.org/10.1080/08989621.2026.2733727
   - title: Lessons Learned from Five Years of Artifact Evaluations at EuroSys
     authors: D. Cono D’Elia, T.D. Doudali, C. Giuffrida, M. Matos, S. Pirelli, G. Portokalidis, V. Schiavoni, S. Signorello, A. Vahldiek-Oberwagner
     venue: REP '25
