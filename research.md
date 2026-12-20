@@ -6,6 +6,11 @@ others:
     venue: Accountability in Research (Volume 33, 2026)
     slug: pandora
     doi: https://doi.org/10.1080/08989621.2026.2733727
+  - title: "Introducing COSIG: The Collection of Open Science Integrity Guides"
+    authors: Y. Ozturk, S. Pirelli, R.A.K. Richardson
+    venue: PLoS Biology
+    slug: cosig
+    doi: https://doi.org/10.1371/journal.pbio.3003817
   - title: Lessons Learned from Five Years of Artifact Evaluations at EuroSys
     authors: D. Cono D’Elia, T.D. Doudali, C. Giuffrida, M. Matos, S. Pirelli, G. Portokalidis, V. Schiavoni, S. Signorello, A. Vahldiek-Oberwagner
     venue: REP '25
